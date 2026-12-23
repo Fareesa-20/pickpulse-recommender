@@ -38,9 +38,7 @@ pickpulse-recommender/
    3. **Launch the app:**
    ```bash
    streamlit run app.py
-```
-   
-
+   ```
    ## 🧠 How It Works
 PickPulse combines each film's genres and descriptive tags into a text corpus, converts them into TF-IDF vectors using pure Python, and computes cosine similarity between titles to rank the closest matches—all cached for snappy performance.
 
